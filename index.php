@@ -264,7 +264,7 @@ include 'header.php';
 <source src="./assets/22aaef_hero_v3_minify.mp4" type="video/mp4"/>
 </video>
 <div class="ats-hero-content ats-scroll-fade">
-<p id="nye-note" style="display:block;width:fit-content;max-width:100%;margin:0 0 1rem;padding:.6em 1.1em;background:#fef9f0;color:#2c1810;border-left:4px solid #c0392b;border-radius:4px;line-height:1.5;text-align:left;box-shadow:0 4px 14px rgba(0,0,0,.25);"><strong style="display:block;font-size:1rem;color:#c0392b;">年末年始も休まず営業します</strong><span style="font-size:.82rem;"><span style="display:inline-block">12月29日（火）〜1月3日（日）は</span><span style="display:inline-block">毎日 12:00〜17:00 で営業します</span></span></p>
+<p id="nye-note" style="display:block;width:fit-content;max-width:100%;margin:0 0 1rem;padding:.6em 1.1em;background:#fef9f0;color:#2c1810;border-left:4px solid #c0392b;border-radius:4px;line-height:1.5;text-align:left;box-shadow:0 4px 14px rgba(0,0,0,.25);"><strong style="display:block;font-size:1rem;color:#c0392b;">年末年始も休まず営業します</strong><span style="font-size:.82rem;"><span style="display:inline-block">12月29日（火）〜1月3日（日）は</span><span style="display:inline-block">毎日 12:00〜17:00 で営業します</span></span><a href="#nye-news" style="pointer-events:auto;display:block;margin-top:.45em;font-size:.78rem;font-weight:700;color:#c0392b;text-decoration:underline;">くわしくはお知らせへ ↓</a></p>
 <script>if (Date.now() >= Date.UTC(2027, 0, 3, 15, 0, 0)) document.getElementById('nye-note').remove();</script>
 <p class="ats-hero-sub">山梨県 河口湖の無料保護猫カフェ<br/>
                       アトリエ高菜先生</p>
@@ -278,11 +278,17 @@ include 'header.php';
 <div class="ats-container ats-scroll-fade" style="max-width:720px;">
 <h2 class="ats-title">NEWS</h2>
 <ul class="ats-news-list">
+<li class="ats-news-item" id="nye-news" style="scroll-margin-top:96px;">
+<span class="ats-news-tag">お知らせ</span>
+<p class="ats-news-text"><strong class="ats-text-accent">年末年始も休まず営業します</strong><br><span style="display:inline-block">12月29日（火）〜1月3日（日）は</span><span style="display:inline-block">毎日 12:00〜17:00 で営業します</span><span style="display:inline-block">（12/31 の木曜日も営業）</span></p>
+<img src="./assets/nye2026_20261220.webp" width="720" height="902" alt="高菜先生グループは年末年始も休まず営業します" loading="lazy" style="display:block;width:100%;max-width:300px;height:auto;margin:6px auto 0;">
+</li>
 <li class="ats-news-item">
 <span class="ats-news-tag">お知らせ</span>
 <p class="ats-news-text">営業時間変更のお知らせ：<strong class="ats-text-accent">平日 11:00〜16:00／土日祝 12:00〜17:00</strong>に変更いたします。定休日は木曜日です（祝日の場合は営業）。</p>
 </li>
 </ul>
+<script>(function(){if(Date.now()>=Date.UTC(2027,0,3,15,0,0)){var n=document.getElementById('nye-news');if(n){ n.parentNode.removeChild(n);}}})();</script>
 </div>
 </div>
 <div class="ats-section bg-white">
